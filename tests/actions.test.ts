@@ -18,7 +18,7 @@ const vedic = {
 
 vi.mock('@roxyapi/sdk', () => ({ createRoxy: () => ({ vedicAstrology: vedic }) }));
 
-const birth = { date: '1990-01-15', time: '14:30:00', latitude: 28.6139, longitude: 77.209, timezone: 5.5 };
+const birth = { date: '1990-01-15', time: '14:30:00', latitude: 40.7143, longitude: -74.006, timezone: -5 };
 
 beforeEach(() => {
   vi.clearAllMocks();

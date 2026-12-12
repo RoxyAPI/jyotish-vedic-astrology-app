@@ -170,7 +170,7 @@ import { createRoxy } from '@roxyapi/sdk';
 const roxy = createRoxy(process.env.ROXY_API_KEY!);
 
 // Geocode the birth city first (required for every chart endpoint).
-const { data: cities } = await roxy.location.searchCities({ query: { q: 'Mumbai' } });
+const { data: cities } = await roxy.location.searchCities({ query: { q: 'Chicago' } });
 const { latitude, longitude, utcOffset: timezone } = cities!.cities[0];
 
 // 1. Kundli (Vedic birth chart). The entry point for every Jyotish product.
