@@ -21,9 +21,9 @@ const PERSON1_DEFAULT: PersonState = { date: '1990-07-04', time: '10:00', ...DEF
 const PERSON2_DEFAULT: PersonState = {
   date: '1992-03-15',
   time: '14:30',
-  latitude: 28.6139,
-  longitude: 77.209,
-  timezone: 5.5,
+  latitude: 34.0522,
+  longitude: -118.2437,
+  timezone: -8,
 };
 
 function PersonForm({
@@ -99,8 +99,8 @@ export function MatchingClient({ lang }: { lang: Lang }) {
       </div>
 
       <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-        <PersonForm label="Person 1" defaultCity="Mumbai, India" value={person1} onChange={setPerson1} />
-        <PersonForm label="Person 2" defaultCity="Delhi, India" value={person2} onChange={setPerson2} />
+        <PersonForm label="Person 1" defaultCity={DEFAULT_CITY.label} value={person1} onChange={setPerson1} />
+        <PersonForm label="Person 2" defaultCity="Los Angeles, United States" value={person2} onChange={setPerson2} />
       </div>
 
       <div className="flex justify-center">

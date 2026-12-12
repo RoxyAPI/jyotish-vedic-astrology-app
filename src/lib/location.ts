@@ -12,12 +12,12 @@ export interface Coords {
   timezone: number;
 }
 
-/** Mumbai. The default location used until the user picks a city. */
+/** Phoenix, the default location until the user picks a city. It keeps UTC-7 all year, so this fixed offset is right on any date. */
 export const DEFAULT_CITY = {
-  label: 'Mumbai, India',
-  latitude: 19.076,
-  longitude: 72.8777,
-  timezone: 5.5,
+  label: 'Phoenix, United States',
+  latitude: 33.4484,
+  longitude: -112.074,
+  timezone: -7,
 } as const;
 
 /** Today as `YYYY-MM-DD`. */
@@ -26,7 +26,7 @@ export function todayString(): string {
 }
 
 /**
- * Resolves a page's date and location from URL search params, falling back to today and Mumbai. The read pages keep their inputs in the URL, so this is how a Server Component recovers them on each render.
+ * Resolves a page's date and location from URL search params, falling back to today and Phoenix. The read pages keep their inputs in the URL, so this is how a Server Component recovers them on each render.
  */
 export function resolveDateAndLocation(params: Record<string, string | string[] | undefined>): {
   date: string;
