@@ -8,6 +8,8 @@
 
 Open-source Next.js template for a Vedic astrology app: kundli generation, daily Panchang, Vimshottari Dasha, Ashtakoot Gun Milan matching, dosha detection, and planetary transits. Built on the [Roxy](https://roxyapi.com) Vedic Astrology API and rendered with [Roxy UI](https://roxyapi.com/ui). One API key, 40+ Jyotish endpoints, full control over your UI and data.
 
+MIT licensed. Runs on a RoxyAPI key: a free 14-day trial key on request at [roxyapi.com/contact](https://roxyapi.com/contact?subject=trial), or any plan from $39 a month for every domain.
+
 Fork it, set one environment variable, and ship.
 
 ### Kundali
@@ -101,7 +103,7 @@ npm install
 
 ### 2. Get your API key
 
-Get instant access at **[roxyapi.com/pricing](https://roxyapi.com/pricing)**. One key unlocks every Vedic astrology and location endpoint. Add it to `.env.local`:
+Get instant access at **[roxyapi.com/pricing](https://roxyapi.com/pricing)**, or ask for a free 14-day trial key at [roxyapi.com/contact](https://roxyapi.com/contact?subject=trial). One key unlocks every Vedic astrology and location endpoint. Add it to `.env.local`:
 
 ```
 ROXY_API_KEY=your-api-key-here
